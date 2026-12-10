@@ -29,6 +29,19 @@ preprocess.py
 train.py
 ```
 
+## Official Benchmark Results
+
+DI2Q was evaluated on the official Argoverse 1 Motion
+Forecasting test set through EvalAI.
+
+The results are available on the
+[official leaderboard](https://eval.ai/web/challenges/challenge-page/454/leaderboard/1279)
+under the submission name `aloys (demo_2interact_av1_tt)`,
+which corresponds to DI2Q during its development stage.
+
+**Note:** As the evaluation challenge has been closed,
+the original submission name can no longer be updated.
+
 ## Entry Points
 
 | File | Purpose |
