@@ -2,13 +2,6 @@
 
 Motion Forecasting, Trajectory Prediction.
 
-## Datasets
-
-| Configuration | Dataset / Task |
-| --- | --- |
-| `av1` | Argoverse 1 motion forecasting |
-| `av2` | Argoverse 2 single-agent motion forecasting |
-| `av2multi` | Argoverse 2 multi-agent motion forecasting |
 
 ## Project Structure
 
