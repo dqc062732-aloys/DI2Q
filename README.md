@@ -16,6 +16,7 @@ Motion Forecasting, Trajectory Prediction.
 ckpt/
   av1.ckpt
 src/
+  runtime.py
   datamodule/
   model/
     layers/
@@ -41,8 +42,13 @@ train.py
 `src/metrics/` contains the training and validation metrics. `ckpt/av1.ckpt`
 provides the Argoverse 1 checkpoint.
 
-The model implementation and `src/runtime.py` are not yet included. The model
-directories remain placeholders, and only the previously published utilities
-are present in `src/utils/`. Training and inference require the remaining
-source files and dependencies; the entry scripts cannot run with the current
-repository contents alone.
+`src/utils/` contains loss functions, learning-rate scheduling, prediction
+export, and local scoring helpers. `src/runtime.py` handles configuration,
+dataset selection, model construction, and checkpoint loading.
+
+The model implementation is not yet included; the model directories remain
+placeholders. Training and inference require those implementations and their
+dependencies, so the entry scripts cannot run with the current repository
+contents alone. The optional multi-agent local scoring helper
+`src/utils/av2_world_eval.py` also requires `vendor/av2_mf`, which is not
+included in this repository.
