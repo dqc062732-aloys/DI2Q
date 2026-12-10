@@ -14,6 +14,7 @@ Motion Forecasting, Trajectory Prediction.
 
 ```text
 ckpt/
+  av1.ckpt
 src/
   datamodule/
   model/
@@ -36,7 +37,12 @@ train.py
 | `eval.py` | Standalone validation or test prediction export |
 | `preprocess.py` | Dataset preprocessing |
 
-The new source directories and `ckpt/` contain placeholders only. The entry
-scripts require `src/runtime.py`, the model and dataset implementations, and
-the complete training dependencies, which are not yet included in this
-repository. They cannot run with the current repository contents alone.
+`src/datamodule/` contains dataset preprocessing and loading implementations;
+`src/metrics/` contains the training and validation metrics. `ckpt/av1.ckpt`
+provides the Argoverse 1 checkpoint.
+
+The model implementation and `src/runtime.py` are not yet included. The model
+directories remain placeholders, and only the previously published utilities
+are present in `src/utils/`. Training and inference require the remaining
+source files and dependencies; the entry scripts cannot run with the current
+repository contents alone.
