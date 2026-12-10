@@ -46,9 +46,4 @@ provides the Argoverse 1 checkpoint.
 export, and local scoring helpers. `src/runtime.py` handles configuration,
 dataset selection, model construction, and checkpoint loading.
 
-The model implementation is not yet included; the model directories remain
-placeholders. Training and inference require those implementations and their
-dependencies, so the entry scripts cannot run with the current repository
-contents alone. The optional multi-agent local scoring helper
-`src/utils/av2_world_eval.py` also requires `vendor/av2_mf`, which is not
-included in this repository.
+
