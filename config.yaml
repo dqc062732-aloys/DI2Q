@@ -1,0 +1,27 @@
+dataset: av2 # av1: Argoverse 1；av2: Argoverse 2 single-agent；av2multi: Argoverse 2 multi-agent
+data_root: null
+checkpoint: null
+pretrained_weights: null
+seed: 2024
+batch_size: 16
+num_workers: 8
+gpus: 2
+accumulate_grad_batches: 4
+epochs: null
+warmup_epochs: 10
+lr: 0.003
+weight_decay: 0.01
+gradient_clip_val: 5.0
+sync_bn: true
+precision: 32-true
+monitor: val_new_minFDE6
+save_top_k: 10
+output_dir: outputs
+model:
+  embed_dim: 128
+  num_heads: 8
+  mlp_ratio: 4.0
+  qkv_bias: false
+  drop_path: 0.2
+  hcm_depth: 3
+  bmf_motifs: 6
